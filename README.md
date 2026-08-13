@@ -167,5 +167,5 @@ However, that is configurable in the gitlab-ci.yml file referenced in the CI/CD 
 ![Completed pipeline](images/completed-pipeline.png)
 
 ## My task history log step by step
-1. Remote mirror:- gitlab to github 13/Aug/2026 at 16:00
+1. Remote mirror:- gitlab to github 13/Aug/2026 at 16:00-17:25hours complete
 2. Integration with slack/google chat
